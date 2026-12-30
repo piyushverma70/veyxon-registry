@@ -1,0 +1,14 @@
+{
+  "name": "hello_lib",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "repository": "https://github.com/piyushverma70/VEYXON_Language",
+      "tarball": "packages/hello_lib-0.1.0.tar.gz",
+      "sha256": "4376ad1cf04fd16a4dd05c4c515a6a544fa135352cf9727b8ed9cdaf725aa1b9",
+      "yanked": false,
+      "dependencies": {},
+      "signatures": []
+    }
+  ]
+}
